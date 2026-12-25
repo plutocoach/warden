@@ -49,9 +49,9 @@ ZSGuard policy engine added.
 Warden runs on **macOS on Apple Silicon (M1 or later)** and **Linux** (x86_64
 and arm64), and on **Windows through WSL** (preview).
 
-1. Get Warden free at **[WardenOfPluto.com](https://wardenofpluto.com)**. We
-   email you a license key, and the Mac download starts straight away. On Linux
-   or Windows, follow the [install guide](https://wardenofpluto.com/docs/install).
+1. Get Warden free at **[WardenOfPluto.com](https://wardenofpluto.com)**, no
+   email needed: Warden sets up its free license when you open it. On Linux or
+   Windows, follow the [install guide](https://wardenofpluto.com/docs/install).
 2. Follow the [Getting started guide](docs/getting-started.md).
 
 ## Docs

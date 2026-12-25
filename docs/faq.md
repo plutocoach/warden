@@ -39,6 +39,15 @@ Warden runs. See [WardenOfPluto.com](https://wardenofpluto.com/#team).
 Yes. It is licensed for commercial work, for your employer, your clients or your
 own company.
 
+**Can I use Warden on more than one computer?**
+Yes, in the free edition too. Link up to five of your own computers in
+**Settings > Computers** with a short code, then check that both show the same
+check code. Memory, rules, policies, skills, settings, automations, Factory items
+and your chat list stay in step between them. Computers talk to each other
+directly; when they can't, an encrypted relay passes the data along without being
+able to read it. Nothing is stored on a Warden server. A change from another
+computer that would loosen a rule waits for you to accept it.
+
 **How do I update?**
 On the Mac, Warden updates itself when a new version is available. On Linux,
 install the new package from [WardenOfPluto.com](https://wardenofpluto.com).

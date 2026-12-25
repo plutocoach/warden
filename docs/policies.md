@@ -24,7 +24,8 @@ stay on under every profile.
 ## Scopes
 
 - **Global** applies to every project.
-- **Project** applies to one project and can be stricter or looser than Global.
+- **Project** applies to one project, on top of Global. It can make a rule
+  stricter. Where Global is stricter, Global's level applies.
 
 ## Custom rules
 

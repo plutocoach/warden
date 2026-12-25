@@ -12,17 +12,16 @@ from step 2.
 ## 1. Download and install
 
 1. Go to [WardenOfPluto.com](https://wardenofpluto.com), choose **Get Warden
-   free** and enter your details. We email you a **license key**, and the
-   download starts straight away.
+   free** and accept the terms. The download starts. No email or account needed.
 2. Open the downloaded `.dmg` and drag **Warden** into **Applications**.
 3. Open Warden. It updates itself when new versions ship.
 
 ## 2. First launch
 
-1. Choose **Individual**. If your company gave you a Warden Team license, choose
+1. Choose **Individual**: Warden sets up its free license by itself, and renews
+   it each year. If your company gave you a Warden Team license, choose
    **Join my team** instead.
-2. Paste the license key from your email.
-3. Connect a model provider. You can change it later in Settings.
+2. Connect a model provider. You can change it later in Settings.
 
 ## 3. Open a project and pick a profile
 
@@ -57,6 +56,7 @@ Open **Decisions** to see every verdict with the rule behind it.
 ## 5. Next steps
 
 - Write your own rules: [Policies and protections](policies.md)
-- Plan work before coding: open a project's **Specs** or **Plans** tab.
+- Plan work before coding: open a project's **Planning** tab, with **Ideas**, **Plans** and
+  **Specs**. Each idea has **Start a chat**.
 - Read the full docs at [WardenOfPluto.com/docs](https://wardenofpluto.com/docs).
 - Found a bug or want a feature? See [CONTRIBUTING.md](../CONTRIBUTING.md).

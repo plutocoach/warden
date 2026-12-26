@@ -1,6 +1,8 @@
 # Policies and protections
 
-Everything the agent does passes through Warden's policy check before it runs.
+Everything the agent does passes through Warden's policy check before it runs,
+except where [Known limitations](https://wardenofpluto.com/docs/limitations) says
+otherwise.
 That covers shell commands, file reads and writes, network requests, git
 operations, and MCP tool calls. The check is deterministic, so the same action
 under the same policy always gets the same answer.

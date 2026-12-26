@@ -6,9 +6,11 @@ Website: [WardenOfPluto.com](https://wardenofpluto.com) · Docs: [WardenOfPluto.
 
 Warden checks every action its agent takes against your policy *before* it runs:
 shell commands, file reads and writes, network calls, git pushes, and MCP tool
-calls. Ask it to read your `.env`, force-push to `main`, or pipe a script from
-the internet into a shell, and Warden stops it inline. You get a plain reason and
-a suggestion for what to do instead.
+calls. The few exceptions are in
+[Known limitations](https://wardenofpluto.com/docs/limitations). Ask it to read
+your `.env`, force-push to `main`, or pipe a script from the internet into a
+shell, and Warden stops it inline. You get a plain reason and a suggestion for
+what to do instead.
 
 The checks are deterministic and run on your machine. The same action always
 gets the same answer. It is a policy engine, not a model guessing whether
